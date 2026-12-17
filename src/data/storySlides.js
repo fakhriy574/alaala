@@ -3,7 +3,7 @@ export const STORY_DATA = {
   song: {
     title: '1000x',
     artist: 'Ghea Indrawari',
-    src: '/music/sampai-jadi-debu.mp3',
+    src: './music/sampai-jadi-debu.mp3',
     lyrics: [
       { at: 0, text: 'Kadang aku iri melihat mereka...' },
       { at: 10, text: 'Saling mencintai dan begitu bahagia' },
@@ -13,7 +13,7 @@ export const STORY_DATA = {
       { at: 41, text: 'Tetap di sampingku, sampai jadi debu...' },
     ],
   },
-  floralAccentSrc: '/images/atmosphere/floral-sprig.png',
+  floralAccentSrc: './images/atmosphere/floral-sprig.png',
   slides: [
     {
       id: 'opening',
@@ -23,7 +23,7 @@ export const STORY_DATA = {
       body: 'Nyalain suaranya dulu ya. Ada lagu 1000x dari Ghea Indrawari sama beberapa halaman kecil buat kamu lihat pelan-pelan.',
       cta: 'Buka & Putar 1000x',
       previewPhoto: {
-        src: '/images/carin/carin-flowers.jpg',
+        src: './images/carin/carin-flowers.jpg',
         alt: 'Carin Apriliani memegang buket bunga warna-warni',
         width: 1024,
         height: 1024,
@@ -37,7 +37,7 @@ export const STORY_DATA = {
       headline: 'Bunga sama yang pegang, jelas bagusan yang pegang.',
       body: 'Gak perlu gaya ribet aja udah kelihatan manis banget. Tiap lihat foto ini rasanya selalu bikin senyum sendiri.',
       photo: {
-        src: '/images/carin/carin-flowers.jpg',
+        src: './images/carin/carin-flowers.jpg',
         alt: 'Carin Apriliani tersenyum lembut memandang buket bunga di dalam mobil',
         width: 1024,
         height: 1024,
@@ -51,7 +51,7 @@ export const STORY_DATA = {
       headline: 'Cuma lagi noleh sebentar, tapi senyumnya selucu ini.',
       body: 'Foto yang gak sengaja ketemu, tapi malah jadi salah satu senyum kamu yang paling tulus dan gak bosen dilihat ulang.',
       photo: {
-        src: '/images/carin/carin-candid-smile.jpg',
+        src: './images/carin/carin-candid-smile.jpg',
         alt: 'Potret candid Carin Apriliani tersenyum lepas memakai kacamata',
         width: 720,
         height: 1280,
@@ -65,7 +65,7 @@ export const STORY_DATA = {
       headline: 'Napas boleh sisa 2%, senyumnya tetap 100%.',
       body: 'Suka banget sama tulisan di papan itu soalnya pas banget sama kamu. Capek sedikit gak apa-apa, yang penting tetap ceria ya.',
       photo: {
-        src: '/images/carin/carin-bukit-cendono.jpg',
+        src: './images/carin/carin-bukit-cendono.jpg',
         alt: 'Carin Apriliani berfoto di sebelah papan Puncak Bukit Cendono 1.131 mdpl',
         width: 819,
         height: 1024,
@@ -79,7 +79,7 @@ export const STORY_DATA = {
       headline: 'Di atas tertulis "anak pendiam", hmm masa iya?',
       body: 'Nanti kita buktiin lagi ya sambil jajan sore, beneran pendiam apa sebenernya paling seru kalau udah diajak cerita.',
       photo: {
-        src: '/images/carin/carin-forest-trail.jpg',
+        src: './images/carin/carin-forest-trail.jpg',
         alt: 'Carin Apriliani berdiri santai di bawah papan kayu bertuliskan GW Tuh Anak Pendiam',
         width: 819,
         height: 1024,
@@ -93,7 +93,7 @@ export const STORY_DATA = {
       headline: 'Dari peluk pohon sampai senyum tipis, semuanya bikin kangen.',
       body: 'Sengaja taruh di sini biar kamu inget, momen santai kamu yang sesederhana ini aja selalu seru buat disimpan.',
       photo: {
-        src: '/images/carin/carin-trail-memories.jpg',
+        src: './images/carin/carin-trail-memories.jpg',
         alt: 'Tiga rangkaian foto Carin Apriliani di alam terbuka bersama papan kayu bertuliskan pesan manis',
         width: 819,
         height: 1024,
