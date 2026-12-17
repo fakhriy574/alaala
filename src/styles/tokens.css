@@ -1,0 +1,24 @@
+:root {
+  /* Warm Daylight & Soft Peach-Blush Palette (WCAG AA verified) */
+  --canvas: #fcfaf7;
+  --canvas-blush: #f7e8ea;
+  --canvas-peach: #fbf0e8;
+  --surface: #ffffff;
+
+  --ink: #2b2426;
+  --ink-muted: #665a5e;
+
+  --accent-rose: #a84e5f;
+  --accent-rose-hover: #913f4f;
+
+  --line-soft: rgba(43, 36, 38, 0.1);
+  --line-rose: rgba(168, 78, 95, 0.22);
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-press: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  --shadow-photo: 0 24px 56px -22px rgba(72, 46, 52, 0.22), 0 4px 12px -4px rgba(43, 36, 38, 0.06);
+}

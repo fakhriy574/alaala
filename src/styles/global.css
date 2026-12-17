@@ -1,0 +1,178 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  [role='button']:not([aria-disabled='true']),
+  [role='tab']:not([aria-disabled='true']) {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  button:disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-rose);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  background-color: var(--ink);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Primary & Secondary Minimal Tactile Buttons */
+.btn-story-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.72rem 1.65rem;
+  border-radius: 999px;
+  background-color: var(--accent-rose);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition:
+    background-color 180ms ease,
+    transform 120ms var(--ease-press);
+}
+
+.btn-story-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-story-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.72rem 1.35rem;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--ink);
+  border: 1px solid rgba(43, 36, 38, 0.18);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 120ms var(--ease-press);
+}
+
+.btn-story-secondary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-story-secondary:disabled {
+  opacity: 0.36;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-story-primary:hover:not(:disabled) {
+    background-color: var(--accent-rose-hover);
+  }
+
+  .btn-story-secondary:hover:not(:disabled) {
+    background-color: var(--canvas-blush);
+    border-color: var(--line-rose);
+  }
+}
+
+/* Subtle Audio Equalizer Bars (only runs while music plays) */
+@keyframes barPulse {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-s {
+  transform-origin: bottom center;
+  animation: barPulse 0.85s ease-in-out infinite;
+}
+
+.eq-s2 {
+  animation-delay: 0.16s;
+  animation-duration: 0.72s;
+}
+
+.eq-s3 {
+  animation-delay: 0.3s;
+  animation-duration: 0.96s;
+}
+
+/* Lightbox Smooth Entry */
+.lb-fade {
+  opacity: 1;
+  transition: opacity 220ms var(--ease-out);
+}
+
+.lb-panel {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity 240ms var(--ease-out),
+    transform 240ms var(--ease-out);
+}
+
+@starting-style {
+  .lb-fade {
+    opacity: 0;
+  }
+  .lb-panel {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-s {
+    animation-play-state: paused !important;
+  }
+
+  .lb-panel {
+    transform: none;
+    transition: opacity 150ms ease;
+  }
+}
